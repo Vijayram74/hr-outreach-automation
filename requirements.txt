@@ -1,0 +1,6 @@
+pandas
+openpyxl
+jinja2
+email-validator
+python-dotenv
+tenacity

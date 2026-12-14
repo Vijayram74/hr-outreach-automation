@@ -1,0 +1,16 @@
+Hi Hiring Team,
+
+I'm {{ candidate_name }}, a {{ graduation_year }} {{ degree }} Computer Science graduate currently interning as a Data Science Intern at Rubixe. I have hands-on experience building Power BI dashboards, writing SQL segmentation queries on approximately 99,000 orders, and developing regression models using Python and Scikit-learn.
+
+I'm actively seeking fresher opportunities in {{ target_roles }} roles.
+
+If there are any relevant openings, I'd appreciate it if you could share the details or direct me to the appropriate person.
+
+Resume: {{ resume_link if resume_link else resume_url }}
+
+Thank you for your time and consideration.
+
+Best regards,
+{{ candidate_name }}
+{{ phone }}
+{{ email }}

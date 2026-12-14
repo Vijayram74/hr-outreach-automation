@@ -1,0 +1,12 @@
+[
+  "Fresher {{ target_roles }} Inquiry — {{ candidate_name }}",
+  "Seeking Fresher Opening in Data Analytics / BI / MIS — {{ candidate_name }}",
+  "{{ graduation_year }} CSE Graduate | Data Analyst Fresher | Job Inquiry",
+  "Inquiry Regarding Fresher Openings at {{ company_name }}",
+  "Fresher Data Analyst | Python, SQL, Power BI | Available Immediately",
+  "Entry-Level Data / BI / MIS Role Inquiry — {{ candidate_name }}",
+  "{{ candidate_name }} | {{ graduation_year }} CSE Graduate | Seeking Data Role",
+  "Fresher Opportunity Inquiry | Data Analytics | {{ candidate_name }}",
+  "Job Inquiry — Fresher in Data Analytics / Business Intelligence",
+  "Exploring Fresher Data Roles at {{ company_name }} | {{ candidate_name }}"
+]
